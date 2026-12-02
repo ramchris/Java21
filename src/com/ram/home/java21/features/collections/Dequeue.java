@@ -6,13 +6,13 @@ import java.util.Deque;
 public class Dequeue {
     static void main(String[] args) {
 
-        Deque<String> deque = new ArrayDeque<>();
+        Deque<String> deque = new ArrayDeque<>(5);
 
         deque.addFirst("JDK 17");
         deque.addLast("JDK 21");
 
-        System.out.println(deque.getFirst());
-        System.out.println(deque.getLast());
+        //System.out.println(deque.getFirst());
+        //System.out.println(deque.getLast());
         deque.add("JDK 22");
         deque.add("JDK 25");
         deque.addFirst("JDK 14");

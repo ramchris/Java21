@@ -16,7 +16,7 @@ public class SymmetricKeyGenerator {
             SecretKey secretKey = generateSymmetricKey();
             System.out.println("Generated Secret Key: " + secretKey);
         } catch (NoSuchAlgorithmException e) {
-            e.printStackTrace();
+            System.out.println(e.fillInStackTrace());
         }
     }
 }

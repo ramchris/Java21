@@ -11,7 +11,7 @@ public class NewSwitchExample {
         }
     }
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
         process(10);         // Integer: 20
         process("hello");    // String: HELLO
         process(5.5);        // Double: 16.0
